@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #111111;
+  --color-muted: #555555;
+  --color-line: #dddddd;
+  --color-tile: #f2f2f2;
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-newsreader);
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  line-height: 1.6;
+}
