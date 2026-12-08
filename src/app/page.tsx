@@ -41,7 +41,19 @@ export default function Home() {
               <p className="min-w-[280px] flex-[2_1_360px] text-muted">
                 {p.summary}
                 {p.stack ? ` · ${p.stack}` : ""}
-                {p.github ? ` · ${p.github}` : ""}
+                {p.github && (
+                  <>
+                    {" · "}
+                    <a
+                      href={p.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-link underline underline-offset-4"
+                    >
+                      GitHub
+                    </a>
+                  </>
+                )}
               </p>
             </li>
           ))}
