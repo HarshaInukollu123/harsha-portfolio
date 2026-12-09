@@ -3,7 +3,13 @@
 import { useState } from "react";
 import { contact, suggestedQuestions } from "@/content/site";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+// The API address is public (the browser calls it directly). Local dev uses the
+// local server; the deployed site uses Render. NEXT_PUBLIC_API_URL overrides both.
+const API_URL =
+  process.env.NEXT_PUBLIC_API_URL ??
+  (process.env.NODE_ENV === "development"
+    ? "http://localhost:8000"
+    : "https://ask-harsha-api.onrender.com");
 
 type Message = {
   role: "user" | "bot";
