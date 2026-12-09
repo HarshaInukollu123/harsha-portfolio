@@ -4,7 +4,7 @@ const items = [
   { label: "Email", href: contact.email ? `mailto:${contact.email}` : "" },
   { label: "LinkedIn", href: contact.linkedin },
   { label: "GitHub", href: contact.github },
-  { label: "Resume", href: contact.resume },
+  { label: "Resume", href: contact.resume, download: "Harsha_Inukollu_Resume.pdf" },
 ];
 
 export default function Footer() {
@@ -23,6 +23,7 @@ export default function Footer() {
             {i.href ? (
               <a
                 href={i.href}
+                download={i.download}
                 {...(i.href.startsWith("http")
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}

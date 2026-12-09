@@ -56,9 +56,9 @@ export const projects: Project[] = [
 ];
 
 export const suggestedQuestions = [
-  "What agents have you built?",
-  "How do you use LangGraph?",
-  "What is your fintech background?",
+  "Give me his resume",
+  "What is his current location?",
+  "What is his current work experience?",
 ];
 
 export const skills = [
@@ -153,7 +153,7 @@ export const experience = [
 ];
 
 export const education = {
-  period: "2023 – 2025", // adjust to your exact start and end dates
+  period: "May 2023 – May 2025", // adjust to your exact start and end dates
   degree: "Master of Science, Computer Science",
   school: "University of Central Missouri, Lee's Summit, MO, USA",
 };
