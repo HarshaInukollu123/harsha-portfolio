@@ -72,7 +72,7 @@ export default function ChatBox() {
             type="button"
             disabled={loading}
             onClick={() => ask(q)}
-            className="min-h-11 cursor-pointer rounded-full border border-ink bg-transparent px-[18px] hover:bg-ink hover:text-white disabled:opacity-50"
+            className="min-h-11 cursor-pointer rounded-full border border-ink bg-transparent px-[18px] transition-all duration-200 hover:-translate-y-0.5 hover:bg-ink hover:text-white disabled:opacity-50"
           >
             {q}
           </button>
