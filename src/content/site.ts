@@ -13,7 +13,7 @@ export const profile = {
   location: "Plainsboro, NJ",
   headline: "AI agents built with a fintech engineer's discipline.",
   intro:
-    "I'm Harsha, a Senior React Developer at Bank of America moving into agentic AI: LangGraph, multi-agent systems, hybrid RAG and observability.",
+    "I'm Harsha, an Application Programmer at Bank of America moving into agentic AI: LangGraph, multi-agent systems, hybrid RAG and observability.",
 };
 
 export const contact = {
@@ -25,15 +25,20 @@ export const contact = {
 
 export const projects: Project[] = [
   {
-    name: "Finance Assistant Agent",
+    name: "Expense Assistant Agent",
     status: "In progress",
-    summary: "[ONE LINE: what it helps people do]",
-    stack: "[TECH STACK]",
+    summary:
+      "A LangGraph expense tracker you chat with in plain language. It answers questions over a Postgres transactions database using tool calling and structured output, with streaming, middleware, persistence (checkpointers and stores), evaluations, observability and guardrails, plus an MCP server and a Chainlit chat UI.",
+    stack: "LangGraph, Postgres, MCP, Chainlit, LangSmith",
+    github: "https://github.com/HarshaInukollu123/expense-agent",
   },
   {
     name: "Ask Harsha",
     status: "In progress",
-    summary: "A RAG chatbot that answers questions about my work and experience.",
+    summary:
+      "The RAG chatbot on this site. It answers questions about my work, skills, education and job interests from curated notes. A LangGraph flow classifies each question, then retrieves with hybrid search (keyword plus embeddings, merged with reciprocal rank fusion) and answers only from what it finds. Guardrails refuse private topics and prompt-injection attempts, and a resume request returns a download button. Built with FastAPI and OpenAI, traced with LangSmith, and deployed on Render.",
+    stack: "LangGraph, FastAPI, OpenAI, hybrid RAG, LangSmith",
+    github: "https://github.com/HarshaInukollu123/ask-harsha-api",
   },
   {
     name: "support-ticket-classifier",

@@ -14,7 +14,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "Harsha | Agentic AI Developer",
   description:
-    "Portfolio of Harsha, a Senior React Developer moving into agentic AI: LangGraph, multi-agent systems and hybrid RAG.",
+    "Portfolio of Harsha, an Application Programmer moving into agentic AI: LangGraph, multi-agent systems and hybrid RAG.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

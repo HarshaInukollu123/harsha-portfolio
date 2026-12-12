@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ChatBox from "@/components/ChatBox";
-import { profile, projects } from "@/content/site";
+import { contact, profile, projects } from "@/content/site";
 
 export default function Home() {
   return (
@@ -17,12 +17,13 @@ export default function Home() {
           >
             View the work
           </Link>
-          <Link
-            href="#contact"
+          <a
+            href={contact.resume}
+            download="Harsha_Inukollu_Resume.pdf"
             className="rounded-full border border-ink px-7 py-3 font-semibold"
           >
-            Get in touch
-          </Link>
+            Resume
+          </a>
         </div>
       </header>
 

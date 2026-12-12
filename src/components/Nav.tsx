@@ -9,7 +9,6 @@ const links = [
   { href: "/skills", label: "Skills" },
   { href: "/experience", label: "Experience" },
   { href: "/#ask", label: "Ask Harsha" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export default function Nav() {
